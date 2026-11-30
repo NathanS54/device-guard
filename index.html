@@ -8,7 +8,7 @@
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <meta name="theme-color" content="#172554" />
-    <script type="module" crossorigin src="./assets/index-DKSuG1Dm.js"></script>
+    <script type="module" crossorigin src="./assets/index-BVPKQ1--.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-W7wSyTde.js">
     <link rel="stylesheet" crossorigin href="./assets/index-1HFpWxg9.css">
   </head>
@@ -171,6 +171,8 @@
           <button id="enroll-button" type="button" disabled>Enroll my face</button>
           <button id="forget-button" type="button" class="secondary" disabled>Forget my face</button>
         </div>
+        <!-- A copy of the enrolling prompts shown under the camera, so they can be seen from here. -->
+        <p id="enroll-progress" class="status" hidden></p>
 
         <h2>Trusted people</h2>
         <ul id="trusted-list" class="chunk-list"></ul>
@@ -194,8 +196,10 @@
         hidden
       >
         <p class="tab-explainer">
-          Get alerts on your phone. Pair it once by scanning a code; there's no account or password. Alert videos
-          are locked on this laptop with a key that only your paired phones get.
+          Get alerts on your phone. Pair it once by scanning a code; there's no account or password. When an alert
+          goes off, its video is locked on the laptop with a key that only your paired phones have, then stored on
+          the site's server (Supabase) for 7 days so your phone can download it. Nobody else, including whoever runs
+          the site, can unlock it. With no phone paired, nothing leaves this laptop.
         </p>
 
         <div id="laptop-pairing" hidden>
