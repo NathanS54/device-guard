@@ -8,9 +8,9 @@
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <meta name="theme-color" content="#172554" />
-    <script type="module" crossorigin src="./assets/index-BBrthDKw.js"></script>
+    <script type="module" crossorigin src="./assets/index-Bys8wgG4.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-W7wSyTde.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-DVeeNkDV.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-BAXUyg4Q.css">
   </head>
   <body>
     <main>
@@ -36,6 +36,9 @@
         </button>
         <button id="guard-button" class="guard-button" type="button" disabled>Arm guard</button>
       </div>
+      <p id="live-notice" class="live-notice" role="status" aria-live="polite" hidden>
+        ● Live: your phone is watching this camera
+      </p>
       <!-- Simulated users in rounds 3 and 4 armed and nearly left with no phone set up. -->
       <div id="pair-nudge" class="pair-nudge" hidden>
         <span>No phone paired: alerts stay on this laptop.</span>
@@ -262,6 +265,12 @@
             <div id="remote-guard" class="remote-guard">
               <p id="remote-guard-state" role="status" aria-live="polite">Checking the laptop…</p>
               <button id="remote-guard-button" type="button" hidden>Arm guard</button>
+            </div>
+            <div class="live-view">
+              <button id="watch-live-button" type="button">Watch live</button>
+              <p id="live-view-status" class="hint" role="status" aria-live="polite"></p>
+              <video id="live-view-video" class="clip-player" autoplay muted playsinline hidden></video>
+              <button id="stop-live-button" type="button" class="secondary" hidden>Stop watching</button>
             </div>
             <div id="notifications-setup" hidden>
               <button id="notifications-button" type="button" hidden>Turn on notifications</button>
