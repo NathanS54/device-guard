@@ -8,9 +8,9 @@
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <meta name="theme-color" content="#172554" />
-    <script type="module" crossorigin src="./assets/index-CGIup8N0.js"></script>
+    <script type="module" crossorigin src="./assets/index-DMU0Dt0M.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-W7wSyTde.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-Bwa7F5Dz.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-C70ceRk1.css">
   </head>
   <body>
     <main>
@@ -226,6 +226,10 @@
             <button id="copy-pairing-link" type="button" class="secondary">Copy pairing link instead</button>
           </div>
           <button id="unpair-phones-button" type="button" class="secondary" hidden>Unpair all phones</button>
+          <p class="hint">
+            Backup if this laptop is ever turned off or taken: turn on Windows' Find My Device (Settings → Privacy
+            &amp; security → Find my device). Your phone links to it under "Laptop missing?".
+          </p>
         </div>
 
         <div id="phone-pairing" hidden>
@@ -261,6 +265,21 @@
             <div id="notifications-setup" hidden>
               <button id="notifications-button" type="button" hidden>Turn on notifications</button>
               <p id="notifications-note" class="hint" role="status" aria-live="polite"></p>
+            </div>
+            <div class="find-laptop">
+              <h2>Laptop missing?</h2>
+              <p class="hint">
+                Device Guard only works while its page is open on the laptop. If the laptop is off or out of reach,
+                Windows' own Find My Device shows where it was last online. Sign in with the Microsoft account you use on
+                the laptop.
+              </p>
+              <a
+                class="button-link"
+                href="https://account.microsoft.com/devices/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Open Find My Device</a
+              >
             </div>
           </div>
           <a id="use-as-guard-link" class="use-as-guard" href="?view=guard">Use this device as a guard instead</a>
