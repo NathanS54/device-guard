@@ -8,9 +8,9 @@
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <meta name="theme-color" content="#172554" />
-    <script type="module" crossorigin src="./assets/index-jDWmXceo.js"></script>
+    <script type="module" crossorigin src="./assets/index-Ce4HC7ll.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-W7wSyTde.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-BAXUyg4Q.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-DGPgLr6M.css">
   </head>
   <body>
     <main>
@@ -82,10 +82,6 @@
 
       <section id="panel-guard" class="panel guard" role="tabpanel" aria-labelledby="tab-guard" data-panel="guard">
         <p class="tab-explainer">Arm it before you step away. If someone you don't know moves the laptop, it saves a recording.</p>
-        <div id="setup-checklist" class="setup-checklist" hidden>
-          <h2>Getting started</h2>
-          <ol id="setup-steps"></ol>
-        </div>
         <p id="guard-status" class="hint" role="status" aria-live="polite"></p>
         <p id="guard-event" class="guard-event" role="status" aria-live="polite" hidden></p>
 
@@ -105,7 +101,7 @@
           </p>
         </details>
 
-        <h2>Recent activity</h2>
+        <h2 id="recent-activity-title">Recent activity</h2>
         <!-- Kept for the code that fills it; alerts also appear, in red, in the list below. -->
         <ul id="event-log-alerts" class="chunk-list event-log" hidden></ul>
         <ul id="event-log-all" class="chunk-list event-log"></ul>
@@ -417,6 +413,16 @@
         <p>You are being recorded, and the owner can track this laptop's location.</p>
         <p>Please put it back where you found it.</p>
         <p class="warning-owner-hint">Owner: look at the camera to unlock.</p>
+      </div>
+    </div>
+
+    <!-- The first-visit tour's card (tour.ts): one sentence at a time. -->
+    <div id="tour-card" class="tour-card" role="dialog" aria-live="polite" aria-label="Tour" hidden>
+      <span id="tour-step-count" class="tour-step-count"></span>
+      <p id="tour-text"></p>
+      <div class="tour-actions">
+        <button id="tour-action" type="button" class="secondary" hidden></button>
+        <button id="tour-skip" type="button" class="tour-skip">Skip tour</button>
       </div>
     </div>
 
